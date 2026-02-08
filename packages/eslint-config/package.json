@@ -1,0 +1,11 @@
+{
+  "name": "@repo/eslint-config",
+  "version": "0.0.0",
+  "private": true,
+  "dependencies": {
+    "@rocketseat/eslint-config": "^2.2.2",
+    "eslint-plugin-simple-import-sort": "^12.0.0",
+    "eslint": "^8.57.0",
+    "@repo/prettier-config": "workspace:*"
+  }
+}
